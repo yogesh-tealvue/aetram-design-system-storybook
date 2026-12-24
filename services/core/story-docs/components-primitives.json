@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-primitives": {
+      "id": "components-primitives",
+      "name": "Primitives",
+      "path": "./src/components/PrimitiveGallery.stories.tsx",
+      "import": "import { Badge, Button, Card, MetricCard, SegmentedControl, TextField } from './reference-primitives';",
+      "stories": {
+        "components-primitives--buttons": {
+          "id": "components-primitives--buttons",
+          "name": "Buttons",
+          "snippet": "const Buttons = () => (\n  <section className=\"aetram-specimen\" style={{ maxWidth: 960, margin: '0 auto' }}>\n    <h1 style={{ marginBottom: 8, fontSize: 26 }}>Buttons</h1>\n    <p className=\"aetram-help\" style={{ marginBottom: 20 }}>\n      Gold carries primary brand emphasis. Buy and Sell retain explicit labels and market semantics.\n    </p>\n    <ButtonExamples />\n  </section>\n);",
+          "template": [
+            "const Buttons = () => (\n  <section className=\"aetram-specimen\" style={{ maxWidth: 960, margin: '0 auto' }}>\n    <h1 style={{ marginBottom: 8, fontSize: 26 }}>Buttons</h1>\n    <p className=\"aetram-help\" style={{ marginBottom: 20 }}>\n      Gold carries primary brand emphasis. Buy and Sell retain explicit labels and market semantics.\n    </p>\n    <ButtonExamples />\n  </section>\n);"
+          ]
+        },
+        "components-primitives--badges": {
+          "id": "components-primitives--badges",
+          "name": "Badges",
+          "snippet": "const Badges = () => (\n  <section className=\"aetram-specimen\" style={{ maxWidth: 960, margin: '0 auto' }}>\n    <h1 style={{ marginBottom: 8, fontSize: 26 }}>Badges and status</h1>\n    <p className=\"aetram-help\" style={{ marginBottom: 20 }}>\n      Use gold for product or instrument identity; reserve positive and negative tones for data.\n    </p>\n    <StatusExamples />\n  </section>\n);",
+          "template": [
+            "const Badges = () => (\n  <section className=\"aetram-specimen\" style={{ maxWidth: 960, margin: '0 auto' }}>\n    <h1 style={{ marginBottom: 8, fontSize: 26 }}>Badges and status</h1>\n    <p className=\"aetram-help\" style={{ marginBottom: 20 }}>\n      Use gold for product or instrument identity; reserve positive and negative tones for data.\n    </p>\n    <StatusExamples />\n  </section>\n);"
+          ]
+        },
+        "components-primitives--fields": {
+          "id": "components-primitives--fields",
+          "name": "Fields",
+          "snippet": "const Fields = () => (\n  <section className=\"aetram-specimen\" style={{ maxWidth: 960, margin: '0 auto' }}>\n    <h1 style={{ marginBottom: 8, fontSize: 26 }}>Form fields</h1>\n    <p className=\"aetram-help\" style={{ marginBottom: 20 }}>\n      Persistent labels, visible helper text, and field-associated validation.\n    </p>\n    <FieldExamples />\n  </section>\n);",
+          "template": [
+            "const Fields = () => (\n  <section className=\"aetram-specimen\" style={{ maxWidth: 960, margin: '0 auto' }}>\n    <h1 style={{ marginBottom: 8, fontSize: 26 }}>Form fields</h1>\n    <p className=\"aetram-help\" style={{ marginBottom: 20 }}>\n      Persistent labels, visible helper text, and field-associated validation.\n    </p>\n    <FieldExamples />\n  </section>\n);"
+          ]
+        },
+        "components-primitives--surfaces-and-data": {
+          "id": "components-primitives--surfaces-and-data",
+          "name": "Surfaces And Data",
+          "snippet": "const SurfacesAndData = () => (\n  <section className=\"aetram-specimen\" style={{ maxWidth: 960, margin: '0 auto' }}>\n    <h1 style={{ marginBottom: 8, fontSize: 26 }}>Surfaces and financial data</h1>\n    <p className=\"aetram-help\" style={{ marginBottom: 20 }}>\n      Quiet neutral surfaces let the gold detail and financial values carry the hierarchy.\n    </p>\n    <SurfaceExamples />\n  </section>\n);",
+          "template": [
+            "const SurfacesAndData = () => (\n  <section className=\"aetram-specimen\" style={{ maxWidth: 960, margin: '0 auto' }}>\n    <h1 style={{ marginBottom: 8, fontSize: 26 }}>Surfaces and financial data</h1>\n    <p className=\"aetram-help\" style={{ marginBottom: 20 }}>\n      Quiet neutral surfaces let the gold detail and financial values carry the hierarchy.\n    </p>\n    <SurfaceExamples />\n  </section>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

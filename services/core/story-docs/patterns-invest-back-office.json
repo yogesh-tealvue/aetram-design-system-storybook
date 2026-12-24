@@ -1,0 +1,61 @@
+{
+  "components": {
+    "patterns-invest-back-office": {
+      "id": "patterns-invest-back-office",
+      "name": "BackOffice",
+      "path": "./src/patterns/InvestBackoffice.stories.tsx",
+      "import": "import {\n  Button,\n  MetricCard,\n  MobilePreviewFrame,\n  SegmentedControl,\n  SelectField,\n  TextField,\n} from '../components/reference-primitives';\nimport { InlineAlert, StatePanel, TradingTable } from '../components/trading-components';",
+      "stories": {
+        "patterns-invest-back-office--historical-reports": {
+          "id": "patterns-invest-back-office--historical-reports",
+          "name": "Historical Reports",
+          "snippet": "const HistoricalReports = () => <ReportsSpecimen />;",
+          "template": [
+            "const HistoricalReports = () => <ReportsSpecimen />;"
+          ]
+        },
+        "patterns-invest-back-office--historical-reports-mobile-reference": {
+          "id": "patterns-invest-back-office--historical-reports-mobile-reference",
+          "name": "Historical Reports Mobile Reference",
+          "snippet": "const HistoricalReportsMobileReference = () => (\n  <MobilePreviewFrame>\n    <ReportsSpecimen />\n  </MobilePreviewFrame>\n);",
+          "template": [
+            "const HistoricalReportsMobileReference = () => (\n  <MobilePreviewFrame>\n    <ReportsSpecimen />\n  </MobilePreviewFrame>\n);"
+          ]
+        },
+        "patterns-invest-back-office--ledger-summary": {
+          "id": "patterns-invest-back-office--ledger-summary",
+          "name": "Ledger Summary",
+          "snippet": "const LedgerSummary = () => <LedgerSpecimen />;",
+          "template": [
+            "const LedgerSummary = () => <LedgerSpecimen />;"
+          ]
+        },
+        "patterns-invest-back-office--ledger-summary-mobile-reference": {
+          "id": "patterns-invest-back-office--ledger-summary-mobile-reference",
+          "name": "Ledger Summary Mobile Reference",
+          "snippet": "const LedgerSummaryMobileReference = () => (\n  <MobilePreviewFrame>\n    <LedgerSpecimen />\n  </MobilePreviewFrame>\n);",
+          "template": [
+            "const LedgerSummaryMobileReference = () => (\n  <MobilePreviewFrame>\n    <LedgerSpecimen />\n  </MobilePreviewFrame>\n);"
+          ]
+        },
+        "patterns-invest-back-office--trade-activity": {
+          "id": "patterns-invest-back-office--trade-activity",
+          "name": "Trade Activity",
+          "snippet": "const TradeActivity = () => <TradeActivitySpecimen />;",
+          "template": [
+            "const TradeActivity = () => <TradeActivitySpecimen />;"
+          ]
+        },
+        "patterns-invest-back-office--trade-activity-mobile-reference": {
+          "id": "patterns-invest-back-office--trade-activity-mobile-reference",
+          "name": "Trade Activity Mobile Reference",
+          "snippet": "const TradeActivityMobileReference = () => (\n  <MobilePreviewFrame>\n    <TradeActivitySpecimen />\n  </MobilePreviewFrame>\n);",
+          "template": [
+            "const TradeActivityMobileReference = () => (\n  <MobilePreviewFrame>\n    <TradeActivitySpecimen />\n  </MobilePreviewFrame>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

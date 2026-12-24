@@ -1,0 +1,69 @@
+{
+  "components": {
+    "patterns-invest-account-preferences": {
+      "id": "patterns-invest-account-preferences",
+      "name": "AccountPreferences",
+      "path": "./src/patterns/InvestAccountPreferences.stories.tsx",
+      "import": "import {\n  Button,\n  Card,\n  MobilePreviewFrame,\n  SegmentedControl,\n  SelectField,\n  SwitchField,\n  TextField,\n} from '../components/reference-primitives';\nimport { InlineAlert } from '../components/trading-components';",
+      "stories": {
+        "patterns-invest-account-preferences--segment-defaults": {
+          "id": "patterns-invest-account-preferences--segment-defaults",
+          "name": "Segment Defaults",
+          "snippet": "const SegmentDefaults = () => <SegmentConfiguration />;",
+          "template": [
+            "const SegmentDefaults = () => <SegmentConfiguration />;"
+          ]
+        },
+        "patterns-invest-account-preferences--segment-defaults-mobile-reference": {
+          "id": "patterns-invest-account-preferences--segment-defaults-mobile-reference",
+          "name": "Segment Defaults Mobile Reference",
+          "snippet": "const SegmentDefaultsMobileReference = () => (\n  <MobilePreviewFrame>\n    <SegmentConfiguration />\n  </MobilePreviewFrame>\n);",
+          "template": [
+            "const SegmentDefaultsMobileReference = () => (\n  <MobilePreviewFrame>\n    <SegmentConfiguration />\n  </MobilePreviewFrame>\n);"
+          ]
+        },
+        "patterns-invest-account-preferences--change-password-requirements": {
+          "id": "patterns-invest-account-preferences--change-password-requirements",
+          "name": "Change Password Requirements",
+          "snippet": "const ChangePasswordRequirements = () => <PasswordSpecimen />;",
+          "template": [
+            "const ChangePasswordRequirements = () => <PasswordSpecimen />;"
+          ]
+        },
+        "patterns-invest-account-preferences--change-password-mobile-reference": {
+          "id": "patterns-invest-account-preferences--change-password-mobile-reference",
+          "name": "Change Password Mobile Reference",
+          "snippet": "const ChangePasswordMobileReference = () => (\n  <MobilePreviewFrame>\n    <PasswordSpecimen />\n  </MobilePreviewFrame>\n);",
+          "template": [
+            "const ChangePasswordMobileReference = () => (\n  <MobilePreviewFrame>\n    <PasswordSpecimen />\n  </MobilePreviewFrame>\n);"
+          ]
+        },
+        "patterns-invest-account-preferences--password-ready-for-review": {
+          "id": "patterns-invest-account-preferences--password-ready-for-review",
+          "name": "Password Ready For Review",
+          "snippet": "const PasswordReadyForReview = () => <PasswordSpecimen initialPassword=\"Demo#47\" />;",
+          "template": [
+            "const PasswordReadyForReview = () => <PasswordSpecimen initialPassword=\"Demo#47\" />;"
+          ]
+        },
+        "patterns-invest-account-preferences--theme-and-display-preferences": {
+          "id": "patterns-invest-account-preferences--theme-and-display-preferences",
+          "name": "Theme And Display Preferences",
+          "snippet": "const ThemeAndDisplayPreferences = () => <ThemePreferences />;",
+          "template": [
+            "const ThemeAndDisplayPreferences = () => <ThemePreferences />;"
+          ]
+        },
+        "patterns-invest-account-preferences--preferences-mobile-reference": {
+          "id": "patterns-invest-account-preferences--preferences-mobile-reference",
+          "name": "Preferences Mobile Reference",
+          "snippet": "const PreferencesMobileReference = () => (\n  <MobilePreviewFrame>\n    <ThemePreferences />\n  </MobilePreviewFrame>\n);",
+          "template": [
+            "const PreferencesMobileReference = () => (\n  <MobilePreviewFrame>\n    <ThemePreferences />\n  </MobilePreviewFrame>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

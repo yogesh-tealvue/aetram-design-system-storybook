@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-market-analytics": {
+      "id": "components-market-analytics",
+      "name": "MarketAnalytics",
+      "path": "./src/components/MarketAnalytics.stories.tsx",
+      "import": "import { Badge, Button, MetricCard, SegmentedControl, SelectField } from './reference-primitives';\nimport { InlineAlert, LoadingRows, StatePanel } from './trading-components';\nimport { OptionChainTable, SyntheticAnalyticsChart } from './advanced-trading-components';",
+      "stories": {
+        "components-market-analytics--chart-and-option-chain": {
+          "id": "components-market-analytics--chart-and-option-chain",
+          "name": "Chart And Option Chain",
+          "snippet": "const ChartAndOptionChain = () => <AnalyticsSpecimen />;",
+          "template": [
+            "const ChartAndOptionChain = () => <AnalyticsSpecimen />;"
+          ]
+        },
+        "components-market-analytics--chart-loading-and-error": {
+          "id": "components-market-analytics--chart-loading-and-error",
+          "name": "Chart Loading And Error",
+          "snippet": "const ChartLoadingAndError = () => <ChartStateSpecimen />;",
+          "template": [
+            "const ChartLoadingAndError = () => <ChartStateSpecimen />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

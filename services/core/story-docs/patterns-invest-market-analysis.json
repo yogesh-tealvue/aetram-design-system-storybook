@@ -1,0 +1,61 @@
+{
+  "components": {
+    "patterns-invest-market-analysis": {
+      "id": "patterns-invest-market-analysis",
+      "name": "MarketAnalysis",
+      "path": "./src/patterns/InvestMarketAnalysis.stories.tsx",
+      "import": "import { InlineAlert, TradingTable } from '../components/trading-components';\nimport { MetricCard, MobilePreviewFrame, SegmentedControl, SelectField } from '../components/reference-primitives';",
+      "stories": {
+        "patterns-invest-market-analysis--stock-heatmap": {
+          "id": "patterns-invest-market-analysis--stock-heatmap",
+          "name": "Stock Heatmap",
+          "snippet": "const StockHeatmap = () => <HeatmapSpecimen />;",
+          "template": [
+            "const StockHeatmap = () => <HeatmapSpecimen />;"
+          ]
+        },
+        "patterns-invest-market-analysis--stock-heatmap-mobile-reference": {
+          "id": "patterns-invest-market-analysis--stock-heatmap-mobile-reference",
+          "name": "Stock Heatmap Mobile Reference",
+          "snippet": "const StockHeatmapMobileReference = () => (\n  <MobilePreviewFrame>\n    <HeatmapSpecimen />\n  </MobilePreviewFrame>\n);",
+          "template": [
+            "const StockHeatmapMobileReference = () => (\n  <MobilePreviewFrame>\n    <HeatmapSpecimen />\n  </MobilePreviewFrame>\n);"
+          ]
+        },
+        "patterns-invest-market-analysis--advance-decline": {
+          "id": "patterns-invest-market-analysis--advance-decline",
+          "name": "Advance Decline",
+          "snippet": "const AdvanceDecline = () => <AdvanceDeclineSpecimen />;",
+          "template": [
+            "const AdvanceDecline = () => <AdvanceDeclineSpecimen />;"
+          ]
+        },
+        "patterns-invest-market-analysis--advance-decline-mobile-reference": {
+          "id": "patterns-invest-market-analysis--advance-decline-mobile-reference",
+          "name": "Advance Decline Mobile Reference",
+          "snippet": "const AdvanceDeclineMobileReference = () => (\n  <MobilePreviewFrame>\n    <AdvanceDeclineSpecimen />\n  </MobilePreviewFrame>\n);",
+          "template": [
+            "const AdvanceDeclineMobileReference = () => (\n  <MobilePreviewFrame>\n    <AdvanceDeclineSpecimen />\n  </MobilePreviewFrame>\n);"
+          ]
+        },
+        "patterns-invest-market-analysis--max-pain-open-interest": {
+          "id": "patterns-invest-market-analysis--max-pain-open-interest",
+          "name": "Max Pain Open Interest",
+          "snippet": "const MaxPainOpenInterest = () => <MaxPainSpecimen />;",
+          "template": [
+            "const MaxPainOpenInterest = () => <MaxPainSpecimen />;"
+          ]
+        },
+        "patterns-invest-market-analysis--max-pain-mobile-reference": {
+          "id": "patterns-invest-market-analysis--max-pain-mobile-reference",
+          "name": "Max Pain Mobile Reference",
+          "snippet": "const MaxPainMobileReference = () => (\n  <MobilePreviewFrame>\n    <MaxPainSpecimen />\n  </MobilePreviewFrame>\n);",
+          "template": [
+            "const MaxPainMobileReference = () => (\n  <MobilePreviewFrame>\n    <MaxPainSpecimen />\n  </MobilePreviewFrame>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

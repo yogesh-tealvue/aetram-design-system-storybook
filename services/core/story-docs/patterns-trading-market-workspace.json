@@ -1,0 +1,21 @@
+{
+  "components": {
+    "patterns-trading-market-workspace": {
+      "id": "patterns-trading-market-workspace",
+      "name": "MarketWorkspace",
+      "path": "./src/patterns/MarketWorkspace.stories.tsx",
+      "import": "import { Badge, SegmentedControl } from '../components/reference-primitives';\nimport { DepthBook, InlineAlert, QuoteHeader } from '../components/trading-components';",
+      "stories": {
+        "patterns-trading-market-workspace--interactive-specimen": {
+          "id": "patterns-trading-market-workspace--interactive-specimen",
+          "name": "Interactive Specimen",
+          "snippet": "const InteractiveSpecimen = () => <MarketWorkspace />;",
+          "template": [
+            "const InteractiveSpecimen = () => <MarketWorkspace />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

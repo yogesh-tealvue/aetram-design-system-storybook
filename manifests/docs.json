@@ -1,0 +1,50 @@
+{
+  "v": 1,
+  "docs": {
+    "foundations-cross-platform-parity--docs": {
+      "id": "foundations-cross-platform-parity--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/foundations-cross-platform-parity--docs.json#/components/foundations-cross-platform-parity--docs/docs/foundations-cross-platform-parity--docs"
+      },
+      "title": "Foundations/Cross-platform parity",
+      "summary": "# Cross-platform parity This Storybook is the visual and interaction reference for the web..."
+    },
+    "foundations-design-language--docs": {
+      "id": "foundations-design-language--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/foundations-design-language--docs.json#/components/foundations-design-language--docs/docs/foundations-design-language--docs"
+      },
+      "title": "Foundations/Design Language",
+      "summary": "# Design language ## Aetram, expressed for financial products Aetram Group spans financial..."
+    },
+    "start-here-governance--docs": {
+      "id": "start-here-governance--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/start-here-governance--docs.json#/components/start-here-governance--docs/docs/start-here-governance--docs"
+      },
+      "title": "Start here/Governance",
+      "summary": "# System governance The system is curated and reviewed; the component count is not the mea..."
+    },
+    "start-here-introduction--docs": {
+      "id": "start-here-introduction--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/start-here-introduction--docs.json#/components/start-here-introduction--docs/docs/start-here-introduction--docs"
+      },
+      "title": "Start here/Introduction",
+      "summary": "# Aetram Design System One shared design language for Trade Mode and Invest Mode, expresse..."
+    },
+    "foundations-trading--docs": {
+      "id": "foundations-trading--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/foundations-trading--docs.json#/components/foundations-trading--docs/docs/foundations-trading--docs"
+      },
+      "title": "Foundations/Trading",
+      "summary": "# Trading foundations Rules for presenting live, delayed, and user-entered financial data ..."
+    }
+  }
+}

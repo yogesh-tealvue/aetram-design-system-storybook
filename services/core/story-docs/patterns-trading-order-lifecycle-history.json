@@ -1,0 +1,63 @@
+{
+  "components": {
+    "patterns-trading-order-lifecycle-history": {
+      "id": "patterns-trading-order-lifecycle-history",
+      "name": "OrderLifecycleSpecimen",
+      "path": "./src/patterns/OrderLifecycle.stories.tsx",
+      "import": "import { Button, SegmentedControl } from '../components/reference-primitives';\nimport { InlineAlert, OrderStatus, TradingTable } from '../components/trading-components';\nimport { OrderLifecycleTimeline } from '../components/advanced-trading-components';",
+      "stories": {
+        "patterns-trading-order-lifecycle-history--order-book-and-lifecycle": {
+          "id": "patterns-trading-order-lifecycle-history--order-book-and-lifecycle",
+          "name": "Order Book And Lifecycle",
+          "snippet": "const OrderBookAndLifecycle = () => <OrderLifecycleSpecimen filter=\"All\" />;",
+          "template": [
+            "const OrderBookAndLifecycle = () => <OrderLifecycleSpecimen",
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": " filter=\"All\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "filter"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "patterns-trading-order-lifecycle-history--open-orders": {
+          "id": "patterns-trading-order-lifecycle-history--open-orders",
+          "name": "Open Orders",
+          "snippet": "const OpenOrders = () => <OrderLifecycleSpecimen filter=\"Open\" />;",
+          "template": [
+            "const OpenOrders = () => <OrderLifecycleSpecimen",
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": " filter=\"Open\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "filter"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

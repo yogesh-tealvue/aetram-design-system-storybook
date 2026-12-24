@@ -1,0 +1,21 @@
+{
+  "components": {
+    "patterns-trading-terminal-account-funds": {
+      "id": "patterns-trading-terminal-account-funds",
+      "name": "Terminal&AccountFunds",
+      "path": "./src/patterns/TerminalFunds.stories.tsx",
+      "import": "import { Badge, Button, MetricCard } from '../components/reference-primitives';\nimport { InlineAlert, RiskMeter, TradingTable } from '../components/trading-components';\nimport { OrderLifecycleTimeline, TerminalPanel } from '../components/advanced-trading-components';",
+      "stories": {
+        "patterns-trading-terminal-account-funds--terminal-panels-and-funds": {
+          "id": "patterns-trading-terminal-account-funds--terminal-panels-and-funds",
+          "name": "Terminal Panels And Funds",
+          "snippet": "const TerminalPanelsAndFunds = () => <TerminalFundsSpecimen />;",
+          "template": [
+            "const TerminalPanelsAndFunds = () => <TerminalFundsSpecimen />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

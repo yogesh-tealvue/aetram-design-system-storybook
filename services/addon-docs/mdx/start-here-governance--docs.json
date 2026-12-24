@@ -1,0 +1,18 @@
+{
+  "components": {
+    "start-here-governance--docs": {
+      "id": "start-here-governance--docs",
+      "name": "start-here-governance--docs",
+      "docs": {
+        "start-here-governance--docs": {
+          "id": "start-here-governance--docs",
+          "name": "Docs",
+          "path": "./src/docs/Governance.mdx",
+          "title": "Start here/Governance",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"Start here/Governance\" />\n\n# System governance\n\nThe system is curated and reviewed; the component count is not the measure of quality. Product teams\nkeep their runtime components independent and adopt approved rules deliberately.\n\n## Maturity labels\n\n| Label | Meaning |\n| --- | --- |\n| Observed | Exists in a current code theme, screen, or reviewed source |\n| Proposed | A documented system direction awaiting design and engineering review |\n| Verified | Rendered and checked in the intended product context, with accessibility evidence |\n| Approved | Design and engineering owners have accepted it for product adoption |\n| Deprecated | No longer recommended; migration guidance is documented |\n\nStorybook examples in this first trading catalog are **proposed reference specimens**, not approved\nproduction components. Source-derived token values remain **observed** until reconciled and approved.\n\n## Change process\n\n1. State the problem, affected product/surface, and users.\n2. Check whether an existing token, component, or pattern can cover it.\n3. Propose the semantics, states, accessibility behavior, and product-specific exceptions.\n4. Add or update a Storybook example with empty/loading/error/disabled states where applicable.\n5. Review with design and engineering owners; verify contrast, keyboard use, and responsive behavior.\n6. Mark the guidance approved only after product-context validation. Migrate app implementations\n   separately and gradually.\n\n## Contribution rules\n\n- Never import a sibling app's UI into this docs workspace.\n- Never make Storybook reference components a shared runtime package by accident.\n- Keep Trade Mode density and interaction needs distinct from Invest Mode.\n- Use synthetic market/account data only.\n- Preserve user appearance and density preferences when adopting guidance.\n- Document why a new token or component is needed and list its supported states.\n- Prefer semantic tokens over one-off hex values. Document intentional exceptions.\n\n## Review ownership\n\nDesign and engineering owners review changes to tokens, component APIs, financial meaning,\naccessibility behavior, and maturity status. Product teams remain responsible for their separate\nimplementations and rollout.\n",
+          "summary": "# System governance The system is curated and reviewed; the component count is not the mea..."
+        }
+      }
+    }
+  }
+}

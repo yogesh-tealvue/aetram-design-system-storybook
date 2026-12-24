@@ -1,0 +1,18 @@
+{
+  "components": {
+    "start-here-introduction--docs": {
+      "id": "start-here-introduction--docs",
+      "name": "start-here-introduction--docs",
+      "docs": {
+        "start-here-introduction--docs": {
+          "id": "start-here-introduction--docs",
+          "name": "Docs",
+          "path": "./src/docs/Introduction.mdx",
+          "title": "Start here/Introduction",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"Start here/Introduction\" />\n\n# Aetram Design System\n\nOne shared design language for Trade Mode and Invest Mode, expressed through product-specific\nthemes and workflows.\n\nThis Storybook workspace is the living catalog for reviewed foundations, component guidance, and\nproduct patterns. The examples in this first slice are **documentation specimens**. A few controls\nare interactive inside Storybook only; none import or impersonate either product's implementation.\n\n## Start with the foundations\n\nUse the toolbar to inspect the four current product/appearance combinations:\n\n- Trade Mode — dark and light\n- Invest Mode — dark and light\n\nThese values are mapped from checked-in theme source as a starting baseline. Treat them as observed\nvalues, not approval to change existing product screens.\n\nThe brand direction is informed by Aetram Group's public positioning across financial services,\ntrading, investments, and bullion, and its “Build, Empower and Innovate” motto. Gold is a deliberate\nbrand accent—not a shortcut for market performance or trade side.\n\n## Product boundaries\n\nThe products share semantic roles, financial-data rules, accessibility expectations, and naming\nconventions. They keep their own shell, component implementation, and interaction model.\n\n## Status labels\n\n- **Observed** — found in source or a reviewed Figma frame\n- **Proposed** — a system rule awaiting design and engineering approval\n- **Verified** — validated in the rendered product and documented with evidence\n\n## First workflow\n\nThe order-entry specimen documents a representative flow, its semantic buy/sell actions, and\nvalidation feedback. All instrument names and values are illustrative only.\n",
+          "summary": "# Aetram Design System One shared design language for Trade Mode and Invest Mode, expresse..."
+        }
+      }
+    }
+  }
+}

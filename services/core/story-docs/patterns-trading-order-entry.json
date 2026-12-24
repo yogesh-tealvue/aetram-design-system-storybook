@@ -1,0 +1,129 @@
+{
+  "components": {
+    "patterns-trading-order-entry": {
+      "id": "patterns-trading-order-entry",
+      "name": "OrderEntrySpecimen",
+      "path": "./src/patterns/OrderEntry.stories.tsx",
+      "stories": {
+        "patterns-trading-order-entry--buy-limit": {
+          "id": "patterns-trading-order-entry--buy-limit",
+          "name": "Buy Limit",
+          "snippet": "const BuyLimit = () => (\n  <OrderEntrySpecimen side=\"buy\" orderType=\"Limit\" validation={false} />\n);",
+          "template": [
+            "const BuyLimit = () => (\n  <OrderEntrySpecimen",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"buy\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "orderType",
+              "text": " orderType=\"Limit\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "validation",
+              "text": " validation={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side",
+                "orderType",
+                "validation"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-trading-order-entry--sell-market": {
+          "id": "patterns-trading-order-entry--sell-market",
+          "name": "Sell Market",
+          "snippet": "const SellMarket = () => (\n  <OrderEntrySpecimen side=\"sell\" orderType=\"Market\" validation={false} />\n);",
+          "template": [
+            "const SellMarket = () => (\n  <OrderEntrySpecimen",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"sell\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "orderType",
+              "text": " orderType=\"Market\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "validation",
+              "text": " validation={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side",
+                "orderType",
+                "validation"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-trading-order-entry--quantity-validation": {
+          "id": "patterns-trading-order-entry--quantity-validation",
+          "name": "Quantity Validation",
+          "snippet": "const QuantityValidation = () => (\n  <OrderEntrySpecimen side=\"buy\" orderType=\"Limit\" validation />\n);",
+          "template": [
+            "const QuantityValidation = () => (\n  <OrderEntrySpecimen",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"buy\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "orderType",
+              "text": " orderType=\"Limit\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "validation",
+              "text": " validation",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side",
+                "orderType",
+                "validation"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

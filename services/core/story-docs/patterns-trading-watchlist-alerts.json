@@ -1,0 +1,63 @@
+{
+  "components": {
+    "patterns-trading-watchlist-alerts": {
+      "id": "patterns-trading-watchlist-alerts",
+      "name": "WatchlistAlertsSpecimen",
+      "path": "./src/patterns/WatchlistAlerts.stories.tsx",
+      "import": "import { AlertStatus } from '../components/advanced-trading-components';\nimport { Badge, Button, Card, SegmentedControl, TextField } from '../components/reference-primitives';\nimport { InlineAlert, StatePanel, TradingTable } from '../components/trading-components';",
+      "stories": {
+        "patterns-trading-watchlist-alerts--interactive-watchlist": {
+          "id": "patterns-trading-watchlist-alerts--interactive-watchlist",
+          "name": "Interactive Watchlist",
+          "snippet": "const InteractiveWatchlist = () => <WatchlistAlertsSpecimen initialSearch=\"\" />;",
+          "template": [
+            "const InteractiveWatchlist = () => <WatchlistAlertsSpecimen",
+            {
+              "kind": "attr",
+              "arg": "initialSearch",
+              "text": " initialSearch=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "initialSearch"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "patterns-trading-watchlist-alerts--search-no-matches": {
+          "id": "patterns-trading-watchlist-alerts--search-no-matches",
+          "name": "Search No Matches",
+          "snippet": "const SearchNoMatches = () => (\n  <WatchlistAlertsSpecimen initialSearch=\"XYZ-EMPTY\" />\n);",
+          "template": [
+            "const SearchNoMatches = () => (\n  <WatchlistAlertsSpecimen",
+            {
+              "kind": "attr",
+              "arg": "initialSearch",
+              "text": " initialSearch=\"XYZ-EMPTY\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "initialSearch"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

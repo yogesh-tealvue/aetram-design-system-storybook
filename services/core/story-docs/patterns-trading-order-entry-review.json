@@ -1,0 +1,63 @@
+{
+  "components": {
+    "patterns-trading-order-entry-review": {
+      "id": "patterns-trading-order-entry-review",
+      "name": "OrderEntryFlow",
+      "path": "./src/patterns/OrderEntryFlow.stories.tsx",
+      "import": "import { Button, Card, TextField } from '../components/reference-primitives';\nimport { InlineAlert, StatePanel } from '../components/trading-components';",
+      "stories": {
+        "patterns-trading-order-entry-review--limit-order": {
+          "id": "patterns-trading-order-entry-review--limit-order",
+          "name": "Limit Order",
+          "snippet": "const LimitOrder = () => <OrderEntryFlow initialInvalid={false} />;",
+          "template": [
+            "const LimitOrder = () => <OrderEntryFlow",
+            {
+              "kind": "attr",
+              "arg": "initialInvalid",
+              "text": " initialInvalid={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "initialInvalid"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "patterns-trading-order-entry-review--validation-on-review": {
+          "id": "patterns-trading-order-entry-review--validation-on-review",
+          "name": "Validation On Review",
+          "snippet": "const ValidationOnReview = () => <OrderEntryFlow initialInvalid />;",
+          "template": [
+            "const ValidationOnReview = () => <OrderEntryFlow",
+            {
+              "kind": "attr",
+              "arg": "initialInvalid",
+              "text": " initialInvalid",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "initialInvalid"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

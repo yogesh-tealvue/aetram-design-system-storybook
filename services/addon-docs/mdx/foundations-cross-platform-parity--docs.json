@@ -1,0 +1,18 @@
+{
+  "components": {
+    "foundations-cross-platform-parity--docs": {
+      "id": "foundations-cross-platform-parity--docs",
+      "name": "foundations-cross-platform-parity--docs",
+      "docs": {
+        "foundations-cross-platform-parity--docs": {
+          "id": "foundations-cross-platform-parity--docs",
+          "name": "Docs",
+          "path": "./src/docs/CrossPlatformParity.mdx",
+          "title": "Foundations/Cross-platform parity",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"Foundations/Cross-platform parity\" />\n\n# Cross-platform parity\n\nThis Storybook is the visual and interaction reference for the web specimens. It can show narrow\nscreen adaptations, but it does **not** render Flutter widgets. Flutter remains a separate runtime\nimplementation.\n\n## Keep the design contract uniform\n\n- Reuse semantic token roles for surfaces, text, borders, focus, brand emphasis, market movement, and\n  action states. Platform code may express them as CSS variables or Dart constants, but the meaning\n  and reviewed values should match.\n- Keep typography roles, number alignment, spacing scale, corner radii, and control states aligned.\n- Keep interaction contracts consistent: labels, validation timing, disabled reasons, confirmation\n  steps, and loading/error/empty recovery should not change just because the implementation changes.\n- Use the same synthetic scenarios in web and Flutter reviews so the same state can be compared.\n- A Flutter widget should be implemented with Flutter-native controls and semantics. Do not import\n  or attempt to wrap React components as runtime Flutter UI.\n\n## Adapt the layout; do not just shrink it\n\nUse the `Mobile reference` stories to inspect intended information priority at phone width.\n\n- Collapse multi-column workspaces into a deliberate reading order. Keep the active instrument and\n  market freshness visible near the relevant data.\n- Reflow filters and toolbars into a clear vertical sequence; avoid clipped controls.\n- Keep dense tables horizontally scrollable only when columns must remain comparable. Otherwise,\n  prefer an explicitly designed row/card summary.\n- Keep charts legible with fewer labels and persistent summary values. Preserve an accessible data\n  table or text summary for the plotted values.\n- Preserve all key values and text cues when color, hover, or desktop-only layout is unavailable.\n- Use comfortable platform-appropriate touch targets (generally 44–48 logical pixels) and account\n  for safe areas, software keyboards, and device text scaling in the Flutter implementation.\n\n## Parity review checklist\n\n1. Review the same story in desktop and phone-width layouts.\n2. Compare semantic token values and text hierarchy with the Flutter build.\n3. Verify keyboard/focus behavior on web and screen-reader/touch semantics on each platform.\n4. Check representative default, selected, disabled, loading, empty, error, and recovery states.\n5. Capture Flutter golden tests or screenshots at matching sizes for visual regression; Storybook\n   screenshots alone cannot prove Flutter parity.\n\nThe mobile specimens are layout references, not a promise that a production Flutter screen has\nalready been implemented or validated.\n",
+          "summary": "# Cross-platform parity This Storybook is the visual and interaction reference for the web..."
+        }
+      }
+    }
+  }
+}

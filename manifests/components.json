@@ -1,0 +1,159 @@
+{
+  "v": 1,
+  "components": {
+    "components-controls": {
+      "id": "components-controls",
+      "name": "Controls",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-controls.json#/components/components-controls"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-controls.json#/components/components-controls"
+      }
+    },
+    "components-market-analytics": {
+      "id": "components-market-analytics",
+      "name": "MarketAnalytics",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-market-analytics.json#/components/components-market-analytics"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-market-analytics.json#/components/components-market-analytics"
+      }
+    },
+    "components-primitives": {
+      "id": "components-primitives",
+      "name": "Primitives",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-primitives.json#/components/components-primitives"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-primitives.json#/components/components-primitives"
+      }
+    },
+    "components-trading": {
+      "id": "components-trading",
+      "name": "Trading",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-trading.json#/components/components-trading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-trading.json#/components/components-trading"
+      }
+    },
+    "foundations-overview": {
+      "id": "foundations-overview",
+      "name": "Overview",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-overview.json#/components/foundations-overview"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-overview.json#/components/foundations-overview"
+      }
+    },
+    "patterns-invest-account-preferences": {
+      "id": "patterns-invest-account-preferences",
+      "name": "AccountPreferences",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-invest-account-preferences.json#/components/patterns-invest-account-preferences"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-invest-account-preferences.json#/components/patterns-invest-account-preferences"
+      }
+    },
+    "patterns-invest-back-office": {
+      "id": "patterns-invest-back-office",
+      "name": "BackOffice",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-invest-back-office.json#/components/patterns-invest-back-office"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-invest-back-office.json#/components/patterns-invest-back-office"
+      }
+    },
+    "patterns-invest-market-analysis": {
+      "id": "patterns-invest-market-analysis",
+      "name": "MarketAnalysis",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-invest-market-analysis.json#/components/patterns-invest-market-analysis"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-invest-market-analysis.json#/components/patterns-invest-market-analysis"
+      }
+    },
+    "patterns-trading-market-workspace": {
+      "id": "patterns-trading-market-workspace",
+      "name": "MarketWorkspace",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-trading-market-workspace.json#/components/patterns-trading-market-workspace"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-trading-market-workspace.json#/components/patterns-trading-market-workspace"
+      }
+    },
+    "patterns-trading-order-entry": {
+      "id": "patterns-trading-order-entry",
+      "name": "OrderEntrySpecimen",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-trading-order-entry.json#/components/patterns-trading-order-entry"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-trading-order-entry.json#/components/patterns-trading-order-entry"
+      }
+    },
+    "patterns-trading-order-entry-review": {
+      "id": "patterns-trading-order-entry-review",
+      "name": "OrderEntryFlow",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-trading-order-entry-review.json#/components/patterns-trading-order-entry-review"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-trading-order-entry-review.json#/components/patterns-trading-order-entry-review"
+      }
+    },
+    "patterns-trading-order-lifecycle-history": {
+      "id": "patterns-trading-order-lifecycle-history",
+      "name": "OrderLifecycleSpecimen",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-trading-order-lifecycle-history.json#/components/patterns-trading-order-lifecycle-history"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-trading-order-lifecycle-history.json#/components/patterns-trading-order-lifecycle-history"
+      }
+    },
+    "patterns-trading-portfolio-risk": {
+      "id": "patterns-trading-portfolio-risk",
+      "name": "Portfolio&Risk",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-trading-portfolio-risk.json#/components/patterns-trading-portfolio-risk"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-trading-portfolio-risk.json#/components/patterns-trading-portfolio-risk"
+      }
+    },
+    "patterns-trading-terminal-account-funds": {
+      "id": "patterns-trading-terminal-account-funds",
+      "name": "Terminal&AccountFunds",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-trading-terminal-account-funds.json#/components/patterns-trading-terminal-account-funds"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-trading-terminal-account-funds.json#/components/patterns-trading-terminal-account-funds"
+      }
+    },
+    "patterns-trading-watchlist-alerts": {
+      "id": "patterns-trading-watchlist-alerts",
+      "name": "WatchlistAlertsSpecimen",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-trading-watchlist-alerts.json#/components/patterns-trading-watchlist-alerts"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-trading-watchlist-alerts.json#/components/patterns-trading-watchlist-alerts"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

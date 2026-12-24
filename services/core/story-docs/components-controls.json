@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-controls": {
+      "id": "components-controls",
+      "name": "Controls",
+      "path": "./src/components/ControlGallery.stories.tsx",
+      "import": "import { Button, CheckboxField, IconButton, SelectField, SwitchField, TextField } from './reference-primitives';",
+      "stories": {
+        "components-controls--buttons-and-icon-actions": {
+          "id": "components-controls--buttons-and-icon-actions",
+          "name": "Buttons And Icon Actions",
+          "snippet": "const ButtonsAndIconActions = () => (\n  <main className=\"aetram-specimen\" style={{ display: 'grid', gap: 18, maxWidth: 820 }}>\n    <section>\n      <h1 style={{ marginBottom: 8, fontSize: 22 }}>Button hierarchy and size</h1>\n      <p className=\"aetram-help\">\n        One primary action per local decision area. Use clear labels; icon-only actions require an\n        accessible name.\n      </p>\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center' }}>\n        <Button size=\"small\" variant=\"secondary\">\n          Compact\n        </Button>\n        <Button>Default</Button>\n        <Button size=\"large\">High emphasis</Button>\n        <IconButton label=\"Add instrument\" title=\"Add instrument\">\n          +\n        </IconButton>\n        <IconButton label=\"More order actions\" title=\"More order actions\">\n          ⋯\n        </IconButton>\n      </div>\n    </section>\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>\n      <Button side=\"buy\">Buy</Button>\n      <Button side=\"sell\">Sell</Button>\n      <Button variant=\"outline\">Add alert</Button>\n      <Button variant=\"ghost\">Cancel</Button>\n      <Button disabled>Unavailable</Button>\n    </div>\n  </main>\n);",
+          "template": [
+            "const ButtonsAndIconActions = () => (\n  <main className=\"aetram-specimen\" style={{ display: 'grid', gap: 18, maxWidth: 820 }}>\n    <section>\n      <h1 style={{ marginBottom: 8, fontSize: 22 }}>Button hierarchy and size</h1>\n      <p className=\"aetram-help\">\n        One primary action per local decision area. Use clear labels; icon-only actions require an\n        accessible name.\n      </p>\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center' }}>\n        <Button size=\"small\" variant=\"secondary\">\n          Compact\n        </Button>\n        <Button>Default</Button>\n        <Button size=\"large\">High emphasis</Button>\n        <IconButton label=\"Add instrument\" title=\"Add instrument\">\n          +\n        </IconButton>\n        <IconButton label=\"More order actions\" title=\"More order actions\">\n          ⋯\n        </IconButton>\n      </div>\n    </section>\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>\n      <Button side=\"buy\">Buy</Button>\n      <Button side=\"sell\">Sell</Button>\n      <Button variant=\"outline\">Add alert</Button>\n      <Button variant=\"ghost\">Cancel</Button>\n      <Button disabled>Unavailable</Button>\n    </div>\n  </main>\n);"
+          ]
+        },
+        "components-controls--form-controls": {
+          "id": "components-controls--form-controls",
+          "name": "Form Controls",
+          "snippet": "const FormControls = () => <InputControls />;",
+          "template": [
+            "const FormControls = () => <InputControls />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
